@@ -4,6 +4,12 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alstonliow&label=Profile%20views&color=0e75b6&style=flat" alt="alstonliow" /> </p>
 
+<ul>
+  <li>🔭 I’m currently building my <a href="https://github.com/alstonliow/study-repo">study repo</a>: algorithms and ML, written by hand</li>
+  <li>🌱 I’m learning math and algorithms with CSES, MIT 6.006, MIT 6.046 and CLRS</li>
+  <li>💬 Ask me about probability, linear algebra and algorithms</li>
+</ul>
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="mailto:alston.liow@gmail.com" target="blank"><img align="center" src="https://cdn.simpleicons.org/gmail/EA4335" alt="email" height="30" width="40" /></a>
@@ -37,6 +43,13 @@
   <img src="https://streak-stats.demolab.com/?user=alstonliow" alt="commit streak" />
 </picture>
 </p>
+
+<a href="https://github.com/alstonliow/study-repo">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo&theme=dark&hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo" alt="study-repo" />
+</picture>
+</a>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58C4DD,100:83C167&height=100&section=footer" alt="" width="100%" />
