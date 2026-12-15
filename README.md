@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Alston 👋
 
-<!--
-**alstonliow/alstonliow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Math** — I study mathematics, computer science and machine learning, and write the notes up in public.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+📚 **[Study Notes](https://github.com/alstonliow/study-repo)** — a personal knowledge system of notes in mathematics, computer science and AI, organised by topic rather than by course. Notes are Markdown + YAML, built with Quarto and Pandoc Lua filters, with generated summaries, prerequisite graphs and algorithm animations.
+
+🌐 **Website:** <https://alstonliow.github.io/study-repo/>
+
+## Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,numpy,pandas,cpp,c,js,ts,react,docker,git,jupyter" alt="skills" />
+</p>
+
+## Stats
+
+<p align="left">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=alstonliow&show_icons=true&locale=en" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=alstonliow&layout=compact&locale=en" alt="Top languages" />
+</p>
+
+<!-- Optional: contact / links
+**Connect:** [GitHub](https://github.com/alstonliow)
 -->
