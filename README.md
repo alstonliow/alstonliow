@@ -10,6 +10,17 @@
   <li>💬 Ask me about probability, linear algebra and algorithms</li>
 </ul>
 
+<h3 align="left">Recently added notes:</h3>
+<!-- RECENT-NOTES:START -->
+<ul>
+  <li><a href="https://alstonliow.github.io/study-repo/notes/cs/algorithms/hiring-problem.html">The Hiring Problem</a></li>
+  <li><a href="https://alstonliow.github.io/study-repo/notes/cs/algorithms/maximum-subarray.html">Maximum Subarray by Divide and Conquer</a></li>
+  <li><a href="https://alstonliow.github.io/study-repo/notes/cs/advanced-complexity/alternation.html">Alternation</a></li>
+  <li><a href="https://alstonliow.github.io/study-repo/notes/cs/advanced-complexity/circuit-complexity.html">Circuit Complexity</a></li>
+  <li><a href="https://alstonliow.github.io/study-repo/notes/ai/graphical-models/belief-propagation.html">Belief Propagation on Trees</a></li>
+</ul>
+<!-- RECENT-NOTES:END -->
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="mailto:alston.liow@gmail.com" target="blank"><img align="center" src="https://cdn.simpleicons.org/gmail/EA4335" alt="email" height="30" width="40" /></a>
