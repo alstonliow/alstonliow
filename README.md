@@ -37,3 +37,7 @@
   <img src="https://streak-stats.demolab.com/?user=alstonliow" alt="commit streak" />
 </picture>
 </p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58C4DD,100:83C167&height=100&section=footer" alt="" width="100%" />
+</p>
