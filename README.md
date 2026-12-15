@@ -1,26 +1,46 @@
-# Hi, I'm Alston 👋
+<img src="assets/header.svg" alt="alstonliow — AI & Math" width="100%" />
 
-**AI & Math** — I study mathematics, computer science and machine learning, and write the notes up in public.
+<br>
 
-## What I'm working on
+I study mathematics, computer science and machine learning, and write everything up as open notes — organised by topic, not by course.
 
-📚 **[Study Notes](https://github.com/alstonliow/study-repo)** — a personal knowledge system of notes in mathematics, computer science and AI, organised by topic rather than by course. Notes are Markdown + YAML, built with Quarto and Pandoc Lua filters, with generated summaries, prerequisite graphs and algorithm animations.
+<br>
 
-🌐 **Website:** <https://alstonliow.github.io/study-repo/>
+### 📚 Featured
 
-## Tools
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,numpy,pandas,cpp,c,js,ts,react,docker,git,jupyter" alt="skills" />
+**[Study Notes](https://github.com/alstonliow/study-repo)**
+
+A personal knowledge system: definitions, theorems, proofs, worked examples and exercises across math, CS and AI — with prerequisite graphs, generated summaries and algorithm animations.
+
+[Read the site →](https://alstonliow.github.io/study-repo/)
+
+</td>
+<td width="50%" valign="top">
+
+**What's inside**
+
+- 🧮 Linear algebra, calculus, probability, statistics
+- 🤖 Machine learning, deep learning, RL, NLP
+- ⚙️ Algorithms, theory of computation, quantum computing
+- 🎞️ Step-by-step algorithm animations
+
+</td>
+</tr>
+</table>
+
+### 🛠️ Tools
+
+<img src="https://skillicons.dev/icons?i=py,pytorch,numpy,pandas,cpp,c,js,ts,react,docker,git,jupyter&perline=12" alt="skills" />
+
+### 📈 Activity
+
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=alstonliow&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58C4DD&icon_color=FFFF00&text_color=c9d1d9" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs?username=alstonliow&layout=compact&hide_border=true&bg_color=0d1117&title_color=58C4DD&text_color=c9d1d9" alt="Top languages" />
 </p>
 
-## Stats
-
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=alstonliow&show_icons=true&locale=en" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=alstonliow&layout=compact&locale=en" alt="Top languages" />
-</p>
-
-<!-- Optional: contact / links
-**Connect:** [GitHub](https://github.com/alstonliow)
--->
+<img src="assets/footer.svg" alt="" width="100%" />
