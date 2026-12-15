@@ -44,6 +44,13 @@
 </picture>
 </p>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alstonliow/alstonliow/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/alstonliow/alstonliow/output/github-snake.svg" alt="contribution snake" width="100%" />
+</picture>
+</p>
+
 <a href="https://github.com/alstonliow/study-repo">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo&theme=dark&hide_border=true">
