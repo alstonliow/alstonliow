@@ -2,7 +2,7 @@
 
 ### AI & Math & CS
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=alstonliow&label=Profile views&color=0e75b6&style=flat" alt="alstonliow" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=alstonliow&label=Profile%20views&color=0e75b6&style=flat" alt="alstonliow" /> </p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -10,16 +10,18 @@
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=sass" alt="sass" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=c" alt="c" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=java" alt="java" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="48" height="48"/> </p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="48" height="48"/> <img src="tools/numpy.svg" alt="numpy" width="48" height="48"/> <img src="tools/pandas.svg" alt="pandas" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="48" height="48"/> <img src="tools/jupyter.svg" alt="jupyter" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="48" height="48"/> </p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=sass" alt="sass" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=react" alt="react" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=django" alt="django" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="48" height="48"/> <img src="https://skillicons.dev/icons?i=git" alt="git" width="48" height="48"/> </p>
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=alstonliow&layout=compact&locale=en&theme=dark&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=alstonliow&layout=compact&locale=en" alt="top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=alstonliow&layout=compact&locale=en" alt="top languages" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=alstonliow&show_icons=true&locale=en&theme=dark&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api?username=alstonliow&show_icons=true&locale=en" alt="github stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=alstonliow&show_icons=true&locale=en" alt="github stats" />
 </picture>
 </p>
 
