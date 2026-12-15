@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58C4DD,100:83C167&height=200&section=header&text=alstonliow&fontSize=60&fontColor=ffffff&desc=AI%20%26%20Math%20%26%20CS&descSize=20&descAlignY=65" alt="alstonliow — AI & Math & CS" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58C4DD,100:83C167&height=200&section=header&text=alstonliow&fontSize=60&fontColor=ffffff&desc=AI%20%26amp%3B%20Math%20%26amp%3B%20CS&descSize=20&descAlignY=65" alt="alstonliow — AI & Math & CS" width="100%" />
 </p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alstonliow&label=Profile%20views&color=0e75b6&style=flat" alt="alstonliow" /> </p>
