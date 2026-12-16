@@ -13,12 +13,12 @@ START, END = "<!-- RECENT-NOTES:START -->", "<!-- RECENT-NOTES:END -->"
 def added_notes(repo):
     out = subprocess.run(
         ["git", "-C", repo, "log", "--diff-filter=A", "--name-only",
-         "--format=@%H", "-n", "300", "--", "notes/*/note.md"],
+         "--format=@%cs", "-n", "300", "--", "notes/*/note.md"],
         capture_output=True, text=True, check=True).stdout
     commits, cur = [], None
     for line in out.splitlines():
         if line.startswith("@"):
-            cur = []; commits.append(cur)
+            cur = []; commits.append((line[1:], cur))
         elif line.strip() and cur is not None:
             cur.append(line.strip())
     return commits
@@ -29,9 +29,23 @@ def title_of(path):
         return None
     return m.group(1).strip().strip('"').strip("'")
 
+AREAS = {"cs": "CS", "math": "Math", "ai": "AI"}
+
+def area_of(note_id):
+    parts = note_id.split("/")
+    top = AREAS.get(parts[0], parts[0].title())
+    sub = parts[-2].replace("-", " ").capitalize() if len(parts) > 2 else ""
+    return f"{top} · {sub}" if sub else top
+
+def short_date(day):
+    y, m, d = map(int, day.split("-"))
+    return f"{MONTHS[m-1]} {d}"
+
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
 def pick(repo):
     seen, picked = set(), []
-    for files in added_notes(repo):
+    for day, files in added_notes(repo):
         n = 0
         for f in files:
             p = pathlib.Path(repo) / f
@@ -42,7 +56,7 @@ def pick(repo):
                 continue
             seen.add(f)
             note_id = f[len("notes/"):-len("/note.md")]
-            picked.append((t, SITE + note_id + ".html"))
+            picked.append((t, SITE + note_id + ".html", area_of(note_id), day))
             n += 1
             if n == PER_COMMIT or len(picked) == COUNT:
                 break
@@ -56,13 +70,16 @@ def esc(s):
 def main():
     repo, readme = sys.argv[1], pathlib.Path(sys.argv[2])
     items = pick(repo)
-    block = START + "\n<ul>\n" + "\n".join(
-        f'  <li><a href="{u}">{esc(t)}</a></li>' for t, u in items) + "\n</ul>\n" + END
+    rows = "\n".join(
+        f"| [{t.replace('|', '&#124;')}]({u}) | {a} | {short_date(d)} |"
+        for t, u, a, d in items)
+    block = (START + "\n| Note | Topic | Added |\n| :-- | :-- | --: |\n" + rows
+             + "\n\n[Browse all notes →](https://alstonliow.github.io/study-repo/)\n" + END)
     s = readme.read_text(encoding="utf-8")
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda m: block, s, flags=re.S)
     if new == s and START not in s:
         sys.exit("markers not found")
     readme.write_text(new, encoding="utf-8")
-    print("\n".join(f"{t} -> {u}" for t, u in items))
+    print("\n".join(f"{t} | {a} | {d}" for t, u, a, d in items))
 
 main()

@@ -12,13 +12,15 @@
 
 <h3 align="left">Recently added notes:</h3>
 <!-- RECENT-NOTES:START -->
-<ul>
-  <li><a href="https://alstonliow.github.io/study-repo/notes/cs/algorithms/hiring-problem.html">The Hiring Problem</a></li>
-  <li><a href="https://alstonliow.github.io/study-repo/notes/cs/algorithms/maximum-subarray.html">Maximum Subarray by Divide and Conquer</a></li>
-  <li><a href="https://alstonliow.github.io/study-repo/notes/cs/advanced-complexity/alternation.html">Alternation</a></li>
-  <li><a href="https://alstonliow.github.io/study-repo/notes/cs/advanced-complexity/circuit-complexity.html">Circuit Complexity</a></li>
-  <li><a href="https://alstonliow.github.io/study-repo/notes/ai/graphical-models/belief-propagation.html">Belief Propagation on Trees</a></li>
-</ul>
+| Note | Topic | Added |
+| :-- | :-- | --: |
+| [The Hiring Problem](https://alstonliow.github.io/study-repo/notes/cs/algorithms/hiring-problem.html) | CS · Algorithms | Dec 9 |
+| [Maximum Subarray by Divide and Conquer](https://alstonliow.github.io/study-repo/notes/cs/algorithms/maximum-subarray.html) | CS · Algorithms | Dec 9 |
+| [Alternation](https://alstonliow.github.io/study-repo/notes/cs/advanced-complexity/alternation.html) | CS · Advanced complexity | Dec 9 |
+| [Circuit Complexity](https://alstonliow.github.io/study-repo/notes/cs/advanced-complexity/circuit-complexity.html) | CS · Advanced complexity | Dec 9 |
+| [Belief Propagation on Trees](https://alstonliow.github.io/study-repo/notes/ai/graphical-models/belief-propagation.html) | AI · Graphical models | Dec 8 |
+
+[Browse all notes →](https://alstonliow.github.io/study-repo/)
 <!-- RECENT-NOTES:END -->
 
 <h3 align="left">Connect with me:</h3>
