@@ -10,19 +10,6 @@
   <li>💬 Ask me about probability, linear algebra and algorithms</li>
 </ul>
 
-<h3 align="left">Recently added notes:</h3>
-<!-- RECENT-NOTES:START -->
-| Note | Topic | Added |
-| :-- | :-- | --: |
-| [The Hiring Problem](https://alstonliow.github.io/study-repo/notes/cs/algorithms/hiring-problem.html) | CS · Algorithms | Dec 9 |
-| [Maximum Subarray by Divide and Conquer](https://alstonliow.github.io/study-repo/notes/cs/algorithms/maximum-subarray.html) | CS · Algorithms | Dec 9 |
-| [Alternation](https://alstonliow.github.io/study-repo/notes/cs/advanced-complexity/alternation.html) | CS · Advanced complexity | Dec 9 |
-| [Circuit Complexity](https://alstonliow.github.io/study-repo/notes/cs/advanced-complexity/circuit-complexity.html) | CS · Advanced complexity | Dec 9 |
-| [Belief Propagation on Trees](https://alstonliow.github.io/study-repo/notes/ai/graphical-models/belief-propagation.html) | AI · Graphical models | Dec 8 |
-
-[Browse all notes →](https://alstonliow.github.io/study-repo/)
-<!-- RECENT-NOTES:END -->
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="mailto:alston.liow@gmail.com" target="blank"><img align="center" src="https://cdn.simpleicons.org/gmail/EA4335" alt="email" height="30" width="40" /></a>
