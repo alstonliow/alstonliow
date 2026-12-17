@@ -57,6 +57,12 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo&cache_seconds=14400&v=2" alt="study-repo" />
 </picture>
 </a>
+<a href="https://github.com/alstonliow/math-from-scratch-cpp">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&theme=dark&hide_border=true&cache_seconds=14400&v=1">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&cache_seconds=14400&v=1" alt="math-from-scratch-cpp" />
+</picture>
+</a>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58C4DD,100:83C167&height=100&section=footer" alt="" width="100%" />
