@@ -53,8 +53,8 @@
 
 <a href="https://github.com/alstonliow/study-repo">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo&theme=dark&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo" alt="study-repo" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo&theme=dark&hide_border=true&cache_seconds=14400&v=2">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo&cache_seconds=14400&v=2" alt="study-repo" />
 </picture>
 </a>
 
