@@ -28,12 +28,12 @@
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=alstonliow&layout=compact&locale=en&theme=dark&hide_border=true">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=alstonliow&layout=compact&locale=en" alt="top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=alstonliow&layout=compact&locale=en&theme=dark&hide_border=true">
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=alstonliow&layout=compact&locale=en" alt="top languages" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=alstonliow&show_icons=true&locale=en&theme=dark&hide_border=true">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=alstonliow&show_icons=true&locale=en" alt="github stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=alstonliow&show_icons=true&locale=en&theme=dark&hide_border=true">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=alstonliow&show_icons=true&locale=en" alt="github stats" />
 </picture>
 </p>
 
@@ -53,14 +53,14 @@
 
 <a href="https://github.com/alstonliow/study-repo">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo&theme=dark&hide_border=true&cache_seconds=14400&v=2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=study-repo&cache_seconds=14400&v=2" alt="study-repo" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=study-repo&theme=dark&hide_border=true&cache_seconds=14400&v=2">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=study-repo&cache_seconds=14400&v=2" alt="study-repo" />
 </picture>
 </a>
 <a href="https://github.com/alstonliow/math-from-scratch-cpp">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&theme=dark&hide_border=true&cache_seconds=14400&v=1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&cache_seconds=14400&v=1" alt="math-from-scratch-cpp" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&theme=dark&hide_border=true&cache_seconds=14400&v=1">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&cache_seconds=14400&v=1" alt="math-from-scratch-cpp" />
 </picture>
 </a>
 
