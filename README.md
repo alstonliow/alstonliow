@@ -5,7 +5,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alstonliow&label=Profile%20views&color=0e75b6&style=flat" alt="alstonliow" /> </p>
 
 <ul>
-  <li>🔭 I’m currently building my <a href="https://github.com/alstonliow/study-repo">study repo</a>, and coding algorithms and ML from scratch by hand</li>
+  <li>🔭 I’m currently building my <a href="https://github.com/alstonliow/study-repo">study repo</a> <!-- study:start -->(1,600+ notes, 55 courses)<!-- study:end -->, and coding algorithms and ML from scratch by hand</li>
   <li>🌱 I’m learning math and algorithms with CSES, MIT 6.006, MIT 6.046 and CLRS</li>
   <li>💬 Ask me about probability, linear algebra and algorithms</li>
 </ul>
@@ -51,18 +51,23 @@
 </picture>
 </p>
 
+<!-- repos:start -->
 <a href="https://github.com/alstonliow/study-repo">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=study-repo&theme=dark&hide_border=true&cache_seconds=14400&v=2">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=study-repo&cache_seconds=14400&v=2" alt="study-repo" />
-</picture>
-</a>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=study-repo&theme=dark&hide_border=true&cache_seconds=14400">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=study-repo&cache_seconds=14400" alt="study-repo" />
+</picture></a>
+<a href="https://github.com/alstonliow/solved-marks">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=solved-marks&theme=dark&hide_border=true&cache_seconds=14400">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=solved-marks&cache_seconds=14400" alt="solved-marks" />
+</picture></a>
 <a href="https://github.com/alstonliow/math-from-scratch-cpp">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&theme=dark&hide_border=true&cache_seconds=14400&v=1">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&cache_seconds=14400&v=1" alt="math-from-scratch-cpp" />
-</picture>
-</a>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&theme=dark&hide_border=true&cache_seconds=14400">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=alstonliow&repo=math-from-scratch-cpp&cache_seconds=14400" alt="math-from-scratch-cpp" />
+</picture></a>
+<!-- repos:end -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58C4DD,100:83C167&height=100&section=footer" alt="" width="100%" />
